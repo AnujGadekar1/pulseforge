@@ -1,0 +1,16 @@
+
+2026-12-26T09:00:01 INFO auth-service Request completed status=200 latency=45ms
+2026-12-26T09:00:02 INFO user-service Request completed status=200 latency=32ms
+2026-12-26T09:00:03 ERROR payment-service Payment gateway failed status=503 latency=420ms
+2026-12-26T09:00:04 INFO inventory-service Request completed status=200 latency=28ms
+2026-12-26T09:00:05 WARN auth-service Slow authentication status=200 latency=310ms
+2026-12-26T09:00:06 ERROR payment-service Database connection failed status=500 latency=550ms
+2026-12-26T09:00:07 INFO user-service Request completed status=200 latency=65ms
+2026-12-26T09:00:08 WARN inventory-service Slow database query status=200 latency=380ms
+2026-12-26T09:00:09 INFO auth-service Request completed status=200 latency=42ms
+2026-12-26T09:00:10 ERROR payment-service Transaction failed status=500 latency=610ms
+2026-12-26T09:00:11 INFO inventory-service Request completed status=200 latency=30ms
+2026-12-26T09:00:12 WARN user-service Slow request status=200 latency=290ms
+2026-12-26T09:00:13 INFO auth-service Request completed status=200 latency=38ms
+2026-12-26T09:00:14 ERROR payment-service Payment service unavailable status=503 latency=700ms
+2026-12-26T09:00:15 INFO user-service Request completed status=200 latency=52ms
